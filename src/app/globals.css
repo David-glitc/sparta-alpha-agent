@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #07090f;
+  --bg-surface: #0d111c;
+  --bg-surface-hover: #131928;
+  --border-subtle: #1b2436;
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: var(--font-onest), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1e293b #07090f;
+}
